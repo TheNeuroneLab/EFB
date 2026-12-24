@@ -1,0 +1,9 @@
+# downloaded or rebuilt by the scripts
+data/
+logs/
+results/
+tex/
+inv.json
+__pycache__/
+*.pyc
+.DS_Store
